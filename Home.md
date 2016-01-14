@@ -56,7 +56,7 @@ bmi2: 54
 bmi2: 53
 bmi2: 59
 bmi2: 56
-bmi2: 54
+bmi2: 54 >
 bmi2: 54
 bmi2: 54
 bmi2: 54

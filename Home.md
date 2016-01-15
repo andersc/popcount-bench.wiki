@@ -1,6 +1,6 @@
 Example output from my Intel Core i7-4650U:
 
-`* Time_to_move_data_without_processing: 194`
+* `Time_to_move_data_without_processing: 194`
 * `Time_to_move_data_without_processing: 59`
 * `Time_to_move_data_without_processing: 43`
 * `Time_to_move_data_without_processing: 45`
